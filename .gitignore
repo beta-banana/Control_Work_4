@@ -1,0 +1,10 @@
+build/
+.qtcreator/
+*.pro.user
+*.pro.user.*
+.qmake.stash
+Makefile
+*.o
+*.moc
+*.app/
+.DS_Store
